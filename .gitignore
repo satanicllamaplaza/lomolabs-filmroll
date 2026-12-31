@@ -1,0 +1,12 @@
+build/
+*.o
+*.out
+.DS_Store
+*.swp
+
+# Large binary wash assets are kept locally, not in git history.
+/assets/graphic_stacks/
+
+# Batch output
+/out/
+/output/

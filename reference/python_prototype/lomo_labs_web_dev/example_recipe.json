@@ -1,0 +1,18 @@
+filterRecipe = [
+  {
+    "filter_name": "black_and_white",
+    "fade_intensity": 100
+  },
+  {
+    "filter_name": "expired_film"
+  },
+  {
+    "filter_name": "flip_the_brownie",
+    "blur": 17
+  },
+  {
+    "filter_name": "film_soup",
+    "soup": "beer",
+    "soak_time": 60
+  }
+]
